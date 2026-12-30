@@ -24,6 +24,6 @@ The final loop represents **Verace Agents**. Software has its own version of the
 
 Pick two tasks where repeating the same action helps in one and hurts in the other. Identify one observation that would tell the machine which task it faces. Then remove that observation. How would you expect its behavior to change?
 
-[Share your experiment on Reddit](https://www.reddit.com/r/Verace_ai/) or [join the GitHub discussion](https://github.com/Verace-Pvt-Ltd/research-notes/discussions/1).
+[Share your experiment in the GitHub discussion](https://github.com/Verace-Pvt-Ltd/research-notes/discussions/1).
 
 [All research notes](./) · [© 2026 Verace Pvt Ltd. All rights reserved.](https://verace.in/license/)
