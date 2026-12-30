@@ -4,6 +4,8 @@
 
 ## Articles
 
+* [What does a GPU power limit change on an M1 MacBook Air?](m1-air.md) · A 46-second demo of M1 OverClocking Lab and a way to compare cooling curves.
+
 * [Seven ways to ask what a machine should remember](seven-tracks.md) · A one-minute video tour of the new website and a guide to each track.
 
 * [When should a robot forget a correction?](robot-corrections.md) · A three-round test for adaptive control.
