@@ -4,6 +4,8 @@
 
 ## Articles
 
+* [Seven ways to ask what a machine should remember](seven-tracks.md) · A one-minute video tour of the new website and a guide to each track.
+
 * [When should a robot forget a correction?](robot-corrections.md) · A three-round test for adaptive control.
 * [What should an AI agent remember about a failed action?](agent-memory.md) · How to test whether an agent learned the right lesson.
 
